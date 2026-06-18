@@ -1,0 +1,161 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 723 >>
+stream
+BT
+/F1 12 Tf
+1 0 0 1 50 780 Tm
+16 TL
+(QR BASED MENU AND ORDERING SYSTEM) Tj
+T*
+() Tj
+T*
+(Student: Swayam Khade) Tj
+T*
+(Department: Computer Science) Tj
+T*
+(Class: BSc 3rd Year) Tj
+T*
+(College: Devchand College Arjunnagar) Tj
+T*
+() Tj
+T*
+(Abstract:) Tj
+T*
+(This project delivers a QR-based ordering system for a multi-outlet food court.) Tj
+T*
+(Customers scan table QR codes, choose an outlet, place an order, pay via a mock flow,) Tj
+T*
+(and track order status live. Kitchens update status in real time and admins manage menus.) Tj
+T*
+() Tj
+T*
+(Problem Statement:) Tj
+T*
+(Food courts face long queues and slow order handling. A QR system reduces waiting time) Tj
+T*
+(and improves order accuracy and service speed.) Tj
+T*
+ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+4 0 obj
+<< /Length 569 >>
+stream
+BT
+/F1 12 Tf
+1 0 0 1 50 780 Tm
+16 TL
+(System Overview:) Tj
+T*
+(- QR scan opens welcome page with table number.) Tj
+T*
+(- Customer selects outlet and menu items.) Tj
+T*
+(- Cart + mock payment creates an order.) Tj
+T*
+(- Kitchen sees orders per outlet and updates status.) Tj
+T*
+(- Admin manages outlets and dishes.) Tj
+T*
+() Tj
+T*
+(Tech Stack:) Tj
+T*
+(- Flask \(Python\)) Tj
+T*
+(- SQLite database) Tj
+T*
+(- HTML/CSS frontend) Tj
+T*
+() Tj
+T*
+(Database Entities:) Tj
+T*
+(- outlets, food_items, tables) Tj
+T*
+(- orders, order_items) Tj
+T*
+(- payments, admin_users) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 592 >>
+stream
+BT
+/F1 12 Tf
+1 0 0 1 50 780 Tm
+16 TL
+(Modules:) Tj
+T*
+(1\) Guest: welcome, menu, cart, checkout, status.) Tj
+T*
+(2\) Outlet \(Kitchen\): login, view orders, update status.) Tj
+T*
+(3\) Admin: login, add/toggle outlets, add/edit dishes, view reports.) Tj
+T*
+() Tj
+T*
+(Key Features:) Tj
+T*
+(- Table QR based ordering) Tj
+T*
+(- Multi-outlet support) Tj
+T*
+(- Live order status) Tj
+T*
+(- Admin controls + menu images) Tj
+T*
+() Tj
+T*
+(Future Scope:) Tj
+T*
+(- Real payment gateway integration) Tj
+T*
+(- SMS/WhatsApp notifications) Tj
+T*
+(- Analytics dashboards) Tj
+T*
+(- Mobile app version) Tj
+T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Pages /Count 3 /Kids [3 0 R 5 0 R 7 0 R] >>
+endobj
+9 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000859 00000 n 
+0000000985 00000 n 
+0000001605 00000 n 
+0000001731 00000 n 
+0000002374 00000 n 
+0000002500 00000 n 
+0000002569 00000 n 
+trailer
+<< /Size 10 /Root 9 0 R >>
+startxref
+2618
+%%EOF
